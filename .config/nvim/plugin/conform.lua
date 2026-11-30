@@ -5,9 +5,13 @@ vim.pack.add({
 require('conform').setup({
   -- Map of filetype to formatters
   formatters_by_ft = {
+    elixir = { "mix" },
+    eelixir = { "mix" },
+    heex = { "mix" },
     javascript = { 'oxfmt' },
     json = { "oxfmt" },
     just = { 'just' },
+    markdown = { "injected" },
     ps1 = { "ps1" },
     sh = { 'shfmt' },
     sql = { 'sleek' },
@@ -38,10 +42,14 @@ require('conform').setup({
       end
     end
 
-    return { timeout_ms = 2500, lsp_format = "fallback" }
+    return { timeout_ms = 3000, lsp_format = "fallback" }
   end,
   -- Customize formatters
   formatters = {
+    injected = {
+      ignore_errors = true
+
+    },
     ps1 = {
       command = "pwsh",
       args = {
@@ -85,3 +93,11 @@ vim.api.nvim_create_user_command("FormatEnable", function()
 end, {
   desc = "Re-enable autoformat-on-save",
 })
+
+vim.keymap.set({ "n", "v" }, "<leader>cF", function()
+  require("conform").format({
+    formatters = { "injected" },
+    timeout_ms = 3000,
+    lsp_format = "fallback"
+  })
+end, { desc = "Format injected code fences" })
