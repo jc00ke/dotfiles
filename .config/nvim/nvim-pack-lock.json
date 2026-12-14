@@ -9,11 +9,11 @@
       "src": "https://github.com/catppuccin/nvim"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "csvview.nvim": {
-      "rev": "f190de76d2eca0380ddcb2425cd582d740699b55",
+      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "mason-lspconfig.nvim": {
@@ -81,7 +81,7 @@
       "src": "https://github.com/nvim-mini/mini.surround"
     },
     "neogit": {
-      "rev": "dc6b89a38d9d96d4e8beaf2bb0221f909082bff7",
+      "rev": "d2e984a303db33cf8575201b6a96e29bf757bbcf",
       "src": "https://github.com/NeogitOrg/neogit"
     },
     "neotest": {
@@ -93,7 +93,7 @@
       "src": "https://github.com/fredrikaverpil/neotest-golang"
     },
     "nvim-lspconfig": {
-      "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
+      "rev": "be6090fa2c89e96c41a57daa7831e4061550ed2c",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -101,7 +101,7 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
@@ -110,7 +110,7 @@
       "src": "https://github.com/AckslD/nvim-trevJ.lua"
     },
     "oil.nvim": {
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
+      "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "other.nvim": {
@@ -122,7 +122,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "quicker.nvim": {
-      "rev": "4a6883cb13fe097a20a046eb55f6dffd239276e3",
+      "rev": "1f2d24cba52d2cd6ab48a99a8a62df7e67a9cb69",
       "src": "https://github.com/stevearc/quicker.nvim"
     },
     "typst-preview.nvim": {
@@ -130,7 +130,7 @@
       "src": "https://github.com/chomosuke/typst-preview.nvim"
     },
     "vim-test": {
-      "rev": "417e78dfcac0f47b5cd2525cfaa5eb37eaf8b238",
+      "rev": "a21dbad19299f610065887ef3b39b2523a17b772",
       "src": "https://github.com/vim-test/vim-test"
     }
   }
