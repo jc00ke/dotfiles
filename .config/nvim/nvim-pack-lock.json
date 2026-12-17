@@ -13,7 +13,7 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "csvview.nvim": {
-      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
+      "rev": "f61cdcd2053f23df2620cc4f2c6b15bcd19725fa",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "mason-lspconfig.nvim": {
@@ -69,7 +69,7 @@
       "src": "https://github.com/nvim-mini/mini.snippets"
     },
     "mini.statuscolumn": {
-      "rev": "f071575b69002f59a4a58d10c1ece85dff8c2c5f",
+      "rev": "b53c1fa84e1b2f9ef78a86656c2546055376e0c3",
       "src": "https://github.com/nvim-mini/mini.statuscolumn"
     },
     "mini.statusline": {
@@ -93,7 +93,7 @@
       "src": "https://github.com/fredrikaverpil/neotest-golang"
     },
     "nvim-lspconfig": {
-      "rev": "be6090fa2c89e96c41a57daa7831e4061550ed2c",
+      "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -130,7 +130,7 @@
       "src": "https://github.com/chomosuke/typst-preview.nvim"
     },
     "vim-test": {
-      "rev": "a21dbad19299f610065887ef3b39b2523a17b772",
+      "rev": "82e34ba2dcd367c647bf3e03d2c010f6a57d6b2b",
       "src": "https://github.com/vim-test/vim-test"
     }
   }
